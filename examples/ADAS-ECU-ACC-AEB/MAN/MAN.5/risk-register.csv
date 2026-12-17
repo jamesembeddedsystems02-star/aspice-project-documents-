@@ -1,0 +1,5 @@
+"ID","Risk","Impact","Mitigation","Owner","Status"
+"R-01","False AEB activation","Unintended braking","Path validity and negative tests; safety analysis","TBD","Open"
+"R-02","Missed hazard","Collision","Timing and detection tests; independent safety analysis","TBD","Open"
+"R-03","Stale radar","Incorrect longitudinal control","Timeout, recovery and fault injection","TBD","Open"
+"R-04","Idealized plant","Misleading vehicle performance","Calibrated plant and vehicle validation before production","TBD","Open"

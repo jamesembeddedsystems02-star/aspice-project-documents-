@@ -1,0 +1,4 @@
+"ID","Stakeholder","Scenario","Acceptance","Verdict"
+"VAL-01","STK-01","Free road and following in nominal simulated highway","TC-01/02/03/04 criteria met","NOT RUN"
+"VAL-02","STK-02","Stationary target on straight dry road idealized plant","TC-08/09/20 criteria met","NOT RUN"
+"VAL-03","STK-03","Radar dropout and restart","TC-06/07/16 criteria met","NOT RUN"
