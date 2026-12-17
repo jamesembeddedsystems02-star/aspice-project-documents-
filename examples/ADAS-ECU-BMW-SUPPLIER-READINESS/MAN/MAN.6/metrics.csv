@@ -1,0 +1,5 @@
+"Metric","Definition","Target","Actual"
+"Requirement test linkage","Requirements with test link / total","100%","100% structural only"
+"Execution progress","Executed / planned","100%","0%"
+"Pass rate","Passed / executed","Project defined","N/A"
+"Open critical findings","Count","0","Not assessed"

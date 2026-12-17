@@ -1,0 +1,7 @@
+"ID","Interface","Units","Period/timeout","Quality controls","OEM mapping"
+"IF-01","Radar target list","m;m/s","20/100 ms illustrative","Timestamp, validity, sequence","TBD"
+"IF-02","Vehicle speed","km/h","TBD","Plausibility/freshness","TBD"
+"IF-03","Brake/cancel","boolean","TBD","Debounce/validity","TBD"
+"IF-04","Acceleration request","m/s²","10 ms illustrative","Arbitration/E2E TBD","TBD"
+"IF-05","Actuator feedback","status","100 ms illustrative","Freshness/plausibility","TBD"
+"IF-06","Diagnostics","UDS","TBD","Access control/DTC lifecycle","TBD"

@@ -1,0 +1,2 @@
+# HIL plan
+Isolated ECU bench or virtual ECU; calibrated I/O, programmable supply, bus simulation, plant model and independent timebase. Check mapping and units before stimulation. Entry requires approved interfaces, case revision, ECU/calibration identity and safe fixture/abort plan. Capture request, measured response, validity, DTC and mode; hash traces. PASS only with valid observations satisfying all predicates; missing data ERROR. Exit requires actual reviewed evidence and deviation disposition.

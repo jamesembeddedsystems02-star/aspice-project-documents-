@@ -1,0 +1,1 @@
+Checked 2026-12-17. R01/R02 support the public quality crosswalk. R04/R05 establish publication editions, not a complete clause audit. R06/R07 demonstrate BMW open engineering tools, not supplier mandates. R08 is consumer assessment, not homologation. R09 is industry practice only. Contract and controlled OEM documents take precedence.

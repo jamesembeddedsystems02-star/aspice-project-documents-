@@ -1,0 +1,4 @@
+# ADAS ECU — BMW-oriented supplier readiness v1.0.0
+Independent example for supplier submission preparation. Not BMW-authored, endorsed or approved. No real customer relationship asserted. Not for production or road operation. Original templates and generic ADAS example unchanged.
+Inherits 20 system and 20 software requirements, 68 verification cases (20 system, 20 software, 10 unit, 9 system integration, 9 software integration), 3 validation scenarios. All numeric values and DTCs are illustrative, not BMW specifications. All tests NOT RUN. Additional scenario concepts require approved criteria and decomposition.
+Start with 00_Project/customer-inputs.csv, 01_References/source-register.csv and 99_Release/approval-gates.csv. Obtain controlled OEM documentation in a private workspace; never upload restricted material to this public repository. All approval gates BLOCKED. Document baseline only.

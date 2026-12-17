@@ -1,0 +1,2 @@
+# BMW-oriented ADAS ECU supplier readiness documents v1.0.0
+Independent document baseline, not BMW-approved. Public reference crosswalk, inherited 20 system and 20 software requirements and 68 verification cases plus 3 validation scenarios; 15 additional scenario concepts; safety/security and approval evidence registers. Originals unchanged. Tests NOT RUN. All customer gates blocked. Publication separate.

@@ -1,0 +1,2 @@
+# Validation plan
+Agree operational conditions, vehicle class, targets, speed, weather, geometry, friction, driver behavior and degradation. Separate simulation, closed course and homologation. Select controlled Euro NCAP protocol if applicable; no thresholds imported. Real vehicle work requires authorized track, safety plan, calibrated equipment, abort criteria and trained operators. Record coverage, repetitions, uncertainty and residual risk.

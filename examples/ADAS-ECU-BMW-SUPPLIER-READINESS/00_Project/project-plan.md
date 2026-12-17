@@ -1,0 +1,3 @@
+# Supplier project plan
+Example BMW-ORIENTED-ADAS-001; v1.0.0; no named signatories. ACC/FCW/AEB scope. All inherited requirements are proposals. Obtain customer inputs, agree RACI, schedule, escalation, assessment scope and deliverables. Proposed internal gates (not verified BMW QMT stage names): contract review; requirements/design; implementation verification; integration; vehicle validation; supplier QA; customer acceptance and applicable PPA.
+Apply SUP.10 change control; record variant, build, calibration, environment and evidence hashes. Independent QA and authorized customer decision required. All gates blocked.

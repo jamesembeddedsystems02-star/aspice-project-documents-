@@ -1,0 +1,4 @@
+"ID","Concern","Cause","Follow-up","ASIL","Status"
+"HZ-01","Unintended braking","False target","HARA/DFMEA/safety concept","TBD","OPEN"
+"HZ-02","Insufficient mitigation","Missed threat or actuator fault","HARA/timing/fault analysis","TBD","OPEN"
+"HZ-03","Unintended acceleration","Stale inputs/reset","HARA/safe-state agreement","TBD","OPEN"
