@@ -1,4 +1,4 @@
-# Automotive SPICE project document library
+# Automotive SPICE (ASPICE) Project Documentation Templates
 
 Original suggested work products for Automotive SPICE 4.1, covering 32 process folders across 11 groups. These templates are not official PAM text or evidence of compliance. Confirm customer scope and model edition. Reference: https://vda-qmc.de/en/automotive-spice/automotive-spice-veroeffentlichungen/
 
@@ -40,3 +40,8 @@ Copy `templates/` to an access-controlled project workspace. Complete `00_Projec
 - [REU/REU.2 — Reuse program management](templates/REU/REU.2/work-product.md)
 
 Additional folders: `00_Project`, `90_Assessment`, `99_Release`. Markdown and CSV are editable in Git and compatible with common document/spreadsheet editors. All records are blank or marked TBD; no fabricated approvals or evidence.
+
+## Related projects
+
+- [Global Scalar HIL Testing Setup — Virtual Automotive ECU and ADAS Test Workbench](https://github.com/jamesembeddedsystems02-star/Hil-testing-tools-)
+- [AraConfig — Adaptive AUTOSAR ARXML Configuration Toolchain](https://github.com/jamesembeddedsystems02-star/adaptive-autosar-tool-)
